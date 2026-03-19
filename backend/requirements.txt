@@ -1,0 +1,22 @@
+# --- Web Framework ---
+fastapi[standard]
+python-dotenv
+
+# --- LangGraph & Logic ---
+langgraph
+langgraph-checkpoint
+langchain
+langchain-core
+langchain-community
+langchain-tavily
+
+# --- AI Model Providers ---
+langchain-groq
+langchain-google-genai
+
+# --- Data & Validation ---
+pydantic
+pydantic-settings
+
+# --- Production Logging (Optional but Good) ---
+loguru

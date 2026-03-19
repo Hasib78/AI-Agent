@@ -1,0 +1,15 @@
+# Logic & Secrets
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+venv/
+env/
+.venv/
+
+# OS/IDE Files
+.vscode/
+.idea/
+.DS_Store

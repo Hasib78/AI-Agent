@@ -1,0 +1,39 @@
+# 🤖 LangGraph Multi-Model AI Agent
+
+A robust, full-stack AI Agent powered by **LangGraph**, **FastAPI**, and **Streamlit**. This agent supports multiple LLM providers (Groq, Gemini) and uses **Tavily Search** to provide real-time web data.
+
+## 🚀 Live Demo
+* [Frontend Application](Link-to-your-streamlit-app)
+* [Backend API Docs](Link-to-your-fastapi-docs)
+
+
+## 💡 Features
+- **Stateful Reasoning:** Uses LangGraph's ReAct agent pattern for multi-step logic.
+- **Multi-Model Support:** Easily switch between Llama 3.3, Gemini 2.5.
+- **Web Search:** Integrated Tavily Search for real-time information retrieval.
+- **FastAPI Backend:** High-performance API serving the agent logic.
+- **Streamlit UI:** Intuitive dashboard for interacting with the AI.
+
+
+
+
+
+
+
+
+<!-- Create a Virtual Environment: python -m venv venv
+
+pip install -r requirements.txt
+
+fastapi dev backend.py
+streamlit run frontend.py
+
+pip install -U langchain-tavily
+
+python ai_agent.py 
+
+BACKEND_URL = 
+Deploy: uvicorn main:app --host 0.0.0.0 --port 10000 or
+uvicorn main:app --host 0.0.0.0 --port $PORT
+PYTHON_VERSION = 3.12.6
+-->

@@ -1,0 +1,45 @@
+# # ==========================================
+# # --- Web Framework & Server ---
+# # ==========================================
+# fastapi[standard]
+# python-dotenv
+
+# # ==========================================
+# # --- LangGraph & Logic ---
+# # ==========================================
+# langgraph
+# langgraph-checkpoint
+# # The main "Agent Engineering" platform
+# langchain
+# # Core interfaces (Recommended for stability)
+# langchain-core
+# # OPTIONAL: Only uncomment if your tutorial uses "LLMChain" or "AgentExecutor"
+# # langchain-classic
+# langchain-community
+# langchain-tavily
+
+# # ==========================================
+# # --- AI Model Providers ---
+# # ==========================================
+# langchain-groq
+# #langchain-openai
+# langchain-google-genai
+# #langchain-deepseek
+
+# # ==========================================
+# # --- Data & Validation ---
+# # ==========================================
+# pydantic
+# pydantic-settings
+
+# # ==========================================
+# # --- Frontend & UI ---
+# # ==========================================
+# streamlit
+
+# # ==========================================
+# # --- Utilities ---
+# # ==========================================
+# requests
+# tqdm
+# loguru
