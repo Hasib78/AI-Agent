@@ -3,8 +3,8 @@
 A robust, full-stack AI Agent powered by **LangGraph**, **FastAPI**, and **Streamlit**. This agent supports multiple LLM providers (Groq, Gemini) and uses **Tavily Search** to provide real-time web data.
 
 ## 🚀 Live Demo
-* [Frontend Application](Link-to-your-streamlit-app)
-* [Backend API Docs](Link-to-your-fastapi-docs)
+* [Frontend Application](https://ai-agent-a9vlohhpd37ezycvfmvbuf.streamlit.app/)
+* [Backend API Docs](https://ai-agent-langgraph-0n9j.onrender.com)
 
 
 ## 💡 Features
@@ -32,8 +32,8 @@ pip install -U langchain-tavily
 
 python ai_agent.py 
 
-BACKEND_URL = 
+BACKEND_URL = "https://ai-agent-langgraph-0n9j.onrender.com"
 Deploy: uvicorn main:app --host 0.0.0.0 --port 10000 or
 uvicorn backend:app --host 0.0.0.0 --port $PORT
-PYTHON_VERSION = 3.12.6
+PYTHON_VERSION = 3.12.6 - without this specific version it shows warning about the compatibility
 -->
