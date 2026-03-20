@@ -4,7 +4,7 @@ A robust, full-stack AI Agent powered by **LangGraph**, **FastAPI**, and **Strea
 
 ## 🚀 Live Demo
 * [Frontend Application](https://ai-agent-a9vlohhpd37ezycvfmvbuf.streamlit.app/)
-* [Backend API Docs](https://ai-agent-langgraph-0n9j.onrender.com)
+* [Backend API Docs](https://ai-agent-langgraph-0n9j.onrender.com/docs)
 
 
 ## 💡 Features
