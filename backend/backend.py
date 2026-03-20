@@ -2,7 +2,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI
 from pydantic import BaseModel
 from typing import List
-from backend.ai_agent import get_response_from_ai_agent
+from ai_agent import get_response_from_ai_agent
 
 load_dotenv()
 

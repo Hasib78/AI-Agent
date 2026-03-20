@@ -34,6 +34,6 @@ python ai_agent.py
 
 BACKEND_URL = 
 Deploy: uvicorn main:app --host 0.0.0.0 --port 10000 or
-uvicorn main:app --host 0.0.0.0 --port $PORT
+uvicorn backend:app --host 0.0.0.0 --port $PORT
 PYTHON_VERSION = 3.12.6
 -->
