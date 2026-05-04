@@ -1,4 +1,4 @@
-# 🤖 LangGraph Multi-Model AI Agent
+# 🤖 Autonomous Multi-LLM Research Agent
 
 A robust, full-stack AI Agent powered by **LangGraph**, **FastAPI**, and **Streamlit**. This agent supports multiple LLM providers (Groq, Gemini) and uses **Tavily Search** to provide real-time web data.
 
